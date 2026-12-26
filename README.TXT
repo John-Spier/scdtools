@@ -44,3 +44,5 @@ scdwav2pcm
   Converts a wav file to Sega CD PCM data
 scdwrite
   Writes Sega CD files out to a CD-R
+scdvideocd/
+  Converts videos into a Sega CD disc image with a chapter player (see scdvideocd/README.md)
